@@ -1,2 +1,1 @@
-welcome to my ftprintf 
-
+FT_PRINTF
