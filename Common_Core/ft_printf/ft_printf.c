@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_printf.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: moucheml <moucheml@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/07 17:21:50 by moucheml          #+#    #+#             */
+/*   Updated: 2026/12/08 11:07:18 by moucheml         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "ft_printf.h"
 
 static int	ft_check(va_list args, char c, int res)
@@ -25,7 +37,7 @@ static int	ft_check(va_list args, char c, int res)
 	else if (c == '%')
 		res = ft_putchar('%');
 	else
-		res = ft_putchar(c);
+		res = ft_printf("%%%c", c);
 	return (res);
 }
 
